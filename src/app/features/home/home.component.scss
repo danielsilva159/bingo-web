@@ -1,0 +1,85 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 25px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  color: #64748b;
+
+  font-size: 18px;
+}
+
+.card span {
+  display: block;
+
+  margin-top: 15px;
+
+  font-size: 42px;
+
+  font-weight: bold;
+
+  color: #2563eb;
+}
+
+.title {
+  margin-top: 20px;
+}
+
+.rooms {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.room {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+button {
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}

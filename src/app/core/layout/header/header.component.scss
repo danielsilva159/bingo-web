@@ -1,0 +1,75 @@
+.header {
+  height: 70px;
+
+  background: #0f172a;
+
+  color: white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 30px;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+}
+
+.logo {
+  font-size: 24px;
+
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #60a5fa;
+}
+
+.user {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.user img {
+  width: 40px;
+
+  height: 40px;
+
+  border-radius: 50%;
+}
+
+button {
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 18px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}

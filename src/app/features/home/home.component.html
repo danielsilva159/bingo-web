@@ -1,0 +1,44 @@
+<app-template>
+  <section class="dashboard">
+    <h1>Welcome 👋</h1>
+
+    <div class="cards">
+      <div class="card">
+        <h2>Open Rooms</h2>
+        <span>12</span>
+      </div>
+
+      <div class="card">
+        <h2>My Cards</h2>
+        <span>3</span>
+      </div>
+
+      <div class="card">
+        <h2>Total Wins</h2>
+        <span>8</span>
+      </div>
+    </div>
+
+    <h2 class="title">Available Rooms</h2>
+
+    <div class="rooms">
+      <div class="room" *ngFor="let room of rooms">
+        <div>
+          <h3>{{ room.name }}</h3>
+
+          <p>
+            Players:
+            {{ room.players }}/{{ room.maxPlayers }}
+          </p>
+
+          <p>
+            Prize:
+            {{ room.prize | currency }}
+          </p>
+        </div>
+
+        <button>Join Room</button>
+      </div>
+    </div>
+  </section>
+</app-template>

@@ -1,0 +1,45 @@
+<app-template>
+  <div class="rooms-page">
+    <h1>Bingo Rooms</h1>
+
+    <div class="filters">
+      <input [(ngModel)]="search" placeholder="Search room" />
+
+      <select [(ngModel)]="status">
+        <option value="OPEN">Open</option>
+        <option value="IN_PROGRESS">In Progress</option>
+        <option value="FINISHED">Finished</option>
+      </select>
+    </div>
+
+    <div class="room-card" *ngFor="let room of rooms">
+      <div class="info">
+        <h2>{{ room.name }}</h2>
+
+        <div class="details">
+          <span>
+            Prize:
+            {{ room.prize | currency }}
+          </span>
+
+          <span>
+            Card:
+            {{ room.cardPrice | currency }}
+          </span>
+
+          <span>
+            Players:
+            {{ room.players }}/{{ room.maxPlayers }}
+          </span>
+
+          <span>
+            Starts:
+            {{ room.startAt | date: "short" }}
+          </span>
+        </div>
+      </div>
+
+      <button>Join Room</button>
+    </div>
+  </div>
+</app-template>
