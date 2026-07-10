@@ -69,32 +69,37 @@ input:focus {
   border-color: #2563eb;
 }
 
-button {
-  width: 100%;
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  button {
+    width: 100%;
 
-  padding: 15px;
+    padding: 15px;
 
-  border: none;
+    border: none;
 
-  border-radius: 10px;
+    border-radius: 10px;
 
-  cursor: pointer;
+    cursor: pointer;
 
-  background: #2563eb;
+    background: #2563eb;
 
-  color: white;
+    color: white;
 
-  font-size: 16px;
+    font-size: 16px;
 
-  transition: 0.3s;
-}
+    transition: 0.3s;
 
-button:hover {
-  background: #1d4ed8;
-}
+    &:hover {
+      background: #1d4ed8;
 
-button:disabled {
-  background: #94a3b8;
+      &:disabled {
+        background: #94a3b8;
 
-  cursor: not-allowed;
+        cursor: not-allowed;
+      }
+    }
+  }
 }

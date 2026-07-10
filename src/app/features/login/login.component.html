@@ -26,10 +26,19 @@
           placeholder="••••••••"
         />
       </div>
-
-      <button type="button" (click)="login()" [disabled]="loading">
-        {{ loading ? "Signing in..." : "Sign In" }}
-      </button>
+      <div class="buttons">
+        <button type="button" (click)="login()" [disabled]="loading">
+          {{ loading ? "Signing in..." : "Sign In" }}
+        </button>
+        <button
+          class="register"
+          type="button"
+          (click)="register()"
+          [disabled]="loading"
+        >
+          {{ loading ? "wait" : "Register" }}
+        </button>
+      </div>
     </form>
   </div>
 </div>

@@ -1,6 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { FormBuilder, Validators, ReactiveFormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-login',
@@ -11,6 +12,8 @@ import { CommonModule } from '@angular/common';
 })
 export class LoginComponent {
   private fb = inject(FormBuilder);
+
+  constructor(private route: Router) {}
 
   loading = false;
 
@@ -31,5 +34,9 @@ export class LoginComponent {
 
     // TODO:
     // this.authService.login(this.form.getRawValue()).subscribe(...)
+  }
+
+  register() {
+    this.route.navigate(['/register']);
   }
 }
